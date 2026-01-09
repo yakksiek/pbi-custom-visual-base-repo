@@ -1,0 +1,41 @@
+cat > .gitignore << 'EOF'
+# Node modules
+node_modules/
+
+# Build output
+dist/
+.tmp/
+.build/
+
+# Power BI package
+*.pbiviz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Webpack stats
+webpack.statistics.dev.html
+webpack.statistics.prod.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+
+# Certificate files
+*.pfx
+*.pem
+EOF
